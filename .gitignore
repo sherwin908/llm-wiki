@@ -8,3 +8,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 本地备份/临时文件（不同步）
+.obsidian/workspace.json.bak
+pocket-budgy-backup-*.json
